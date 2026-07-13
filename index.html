@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>병원 대기 일정</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h2>🏥 병원 대기 일정</h2>
+
+<div class="box">
+<h3>👥 담당자 관리</h3>
+<div id="personList"></div>
+<input id="newPerson" placeholder="새 담당자 이름">
+<button onclick="addPerson()">추가</button>
+</div>
+
+<table id="table">
+<tr>
+<th>시작날짜</th><th>시작시간</th><th>종료날짜</th><th>종료시간</th><th>담당자</th><th>메모</th><th></th>
+</tr>
+</table>
+
+<button class="add" onclick="addRow()">➕ 일정 추가</button>
+
+<script src="script.js"></script>
+</body>
+</html>
